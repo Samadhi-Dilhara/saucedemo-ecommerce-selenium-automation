@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ECommerce Automation Suite" parallel="none" verbose="1">
+
+    <parameter name="browser" value="chrome"/>
+
+<!--    Login Tests-->
+    <test name="Login Tests" preserve-order="true">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.LoginTests"/>
+        </classes>
+    </test>
+
+<!--    Inventory Tests-->
+    <test name="Inventory Tests" preserve-order="true">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.InventoryTests"/>
+        </classes>
+    </test>
+
+    <test name="Cart Tests" preserve-order="true">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.CartTests"/>
+        </classes>
+    </test>
+
+    <test name="Checkout Tests" preserve-order="true">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.CheckoutTests"/>
+        </classes>
+    </test>
+
+    <test name="E2E Tests" preserve-order="true">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.E2EOrderTests"/>
+        </classes>
+    </test>
+
+</suite>
